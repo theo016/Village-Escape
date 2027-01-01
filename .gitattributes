@@ -1,0 +1,2 @@
+Village_Escape_Build/** filter=lfs diff=lfs merge=lfs -text
+Documentation/*.mp4 filter=lfs diff=lfs merge=lfs -text
